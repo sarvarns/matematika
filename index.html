@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#070B14" />
+    <meta
+      name="description"
+      content="SARVAR MATH LAB — TDIU Amaliy Matematika 1 yakuniy nazorat bazasi: 12 bo'lim, 360/360 xatosiz interaktiv yechimlar, 2D/3D geometriya, grafik ChPM, simpleks va transport vizualizatorlari."
+    />
+    <title>SARVAR MATH LAB — Amaliy Matematika 1 (360/360)</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2306B6D4'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070B14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='url(%23g)' font-family='Arial,sans-serif' font-weight='800' font-size='32'%3E%E2%88%91%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('sml_theme');
+          if (t === 'light' || t === 'dark') {
+            document.documentElement.setAttribute('data-theme', t);
+            if (t === 'light') {
+              document.documentElement.classList.remove('dark');
+            } else {
+              document.documentElement.classList.add('dark');
+            }
+          } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BalfD2oG.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/framer-motion-C_3bAcc9.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-vendor-DUC0cvZJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/katex-uLN8M5ZI.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CPyd9f9V.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
